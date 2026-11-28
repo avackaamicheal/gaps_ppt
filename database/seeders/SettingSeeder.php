@@ -16,7 +16,7 @@ class SettingSeeder extends Seeder
             // General / Brand
             [
                 'key' => 'agency_name',
-                'value' => 'Victor Akande Real Estate',
+                'value' => 'Gaps Homes Nig Ltd',
                 'group' => 'general',
             ],
             [
