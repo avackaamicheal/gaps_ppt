@@ -59,7 +59,7 @@ class EnquiryController extends Controller
             'status' => Enquiry::STATUS_NEW,
         ]);
 
-        return back()->with('enquiry_success', 'Thank you! Your enquiry has been received. Victor Akande will review your request and get in touch shortly.');
+        return back()->with('enquiry_success', 'Thank you! Your enquiry has been received. Gaps Homes Nig Ltd will review your request and get in touch shortly.');
     }
 }
 

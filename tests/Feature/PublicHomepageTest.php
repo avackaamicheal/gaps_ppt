@@ -39,7 +39,7 @@ class PublicHomepageTest extends TestCase
         $response = $this->get('/');
 
         $response->assertStatus(200);
-        $response->assertSeeText('Victor Akande');
+        $response->assertSeeText('Gaps Homes Nig Ltd');
         $response->assertSeeText('Independent Real Estate Consultant');
     }
 

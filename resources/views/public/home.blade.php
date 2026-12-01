@@ -23,19 +23,9 @@
                 <span>{{ settings('agency_name', 'Gaps Homes Nig Ltd') }} • Direct Independent Advisory</span>
             </div>
 
-            <!-- Two-Tone Hero Headline -->
-            @php
-                $headline = settings('homepage_headline', 'Secure Verified Land & Prime Properties Across Nigeria.');
-                $words = explode(' ', trim($headline));
-                $splitPoint = max(1, (int) ceil(count($words) / 2));
-                $headlineTop = implode(' ', array_slice($words, 0, $splitPoint));
-                $headlineAccent = implode(' ', array_slice($words, $splitPoint));
-            @endphp
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
-                <span class="block text-white">{{ $headlineTop }}</span>
-                @if ($headlineAccent !== '')
-                    <span class="block text-terracotta">{{ $headlineAccent }}</span>
-                @endif
+            <!-- Hero Headline -->
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
+                {{ settings('homepage_headline', 'Secure Verified Land & Prime Properties Across Nigeria.') }}
             </h1>
 
             <p class="text-lg sm:text-xl text-sand/85 leading-relaxed mb-8 max-w-2xl">
@@ -50,7 +40,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                     </svg>
                 </a>
-                <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', settings('whatsapp_number', '2348000000000')) }}?text={{ urlencode('Hello Victor, I would like to consult on available properties') }}" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-xs border border-sand/35 text-ivory font-semibold text-base transition-all flex items-center gap-2">
+                <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', settings('whatsapp_number', '2348000000000')) }}?text={{ urlencode('Hello Gaps Homes Nig Ltd, I would like to consult on available properties') }}" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-xs border border-sand/35 text-ivory font-semibold text-base transition-all flex items-center gap-2">
                     <svg class="w-4 h-4 fill-current text-terracotta" viewBox="0 0 24 24">
                         <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
                     </svg>
@@ -69,7 +59,7 @@
                     <p class="text-xs text-sand/75 mt-1 uppercase tracking-wider">Agent Access</p>
                 </div>
                 <div>
-                    <p class="text-3xl font-extrabold text-terracotta">Lagos &amp; Beyond</p>
+                    <p class="text-3xl font-extrabold text-terracotta">Plateau &amp; Beyond</p>
                     <p class="text-xs text-sand/75 mt-1 uppercase tracking-wider">Prime Growth Hubs</p>
                 </div>
             </div>
@@ -148,14 +138,14 @@
                             @endif
 
                             <div class="absolute top-3 left-3 flex gap-1.5">
-                                <span class="px-2.5 py-1 rounded-md text-2xs font-extrabold uppercase text-white {{ $prop->isLand() ? 'bg-espresso' : 'bg-terracotta-dark' }}">
+                                <span class="px-2.5 py-1 rounded-md text-2xs font-extrabold text-white {{ $prop->isLand() ? 'bg-espresso' : 'bg-terracotta-dark' }}">
                                     {{ $prop->category->name }}
                                 </span>
                             </div>
 
-                            <span class="absolute bottom-3 right-3 px-2 py-0.5 rounded text-3xs font-mono font-bold bg-espresso-dark/85 text-ivory">
+                            <!-- <span class="absolute bottom-3 right-3 px-2 py-0.5 rounded text-3xs font-mono font-bold bg-espresso-dark/85 text-ivory">
                                 {{ $prop->reference }}
-                            </span>
+                            </span> -->
                         </a>
 
                         <div class="p-6 flex-1 flex flex-col justify-between">
@@ -195,7 +185,7 @@
 <!-- Verified Client Endorsements & Trust Showcase (30% Secondary Dark Anchor) -->
 @if (isset($testimonials) && $testimonials->isNotEmpty())
 <section class="py-20 bg-espresso-dark text-white relative overflow-hidden border-t border-espresso">
-    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#E3CCAF_1px,transparent_1px)] [background-size:20px_20px]"></div>
+    <!-- <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#E3CCAF_1px,transparent_1px)] [background-size:20px_20px]"></div> -->
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-16">
             <span class="text-xs font-bold text-terracotta uppercase tracking-widest">Client Trust &amp; Proven Results</span>
@@ -268,7 +258,7 @@
                             <span class="px-3 py-1 rounded-full bg-terracotta/25 border border-terracotta/40 text-sand text-xs font-semibold uppercase tracking-wider">
                                 Independent Advisor
                             </span>
-                            <h3 class="text-2xl font-bold mt-2 text-ivory">{{ settings('agent_name', 'Victor Akande') }}</h3>
+                            <h3 class="text-2xl font-bold mt-2 text-ivory">{{ settings('agency_name', 'Gaps Homes Nig Ltd') }}</h3>
                             <p class="text-sm text-sand/85 mt-1">{{ settings('agent_title', 'Real Estate Investment & Property Advisory') }}</p>
                         </div>
                     </div>
@@ -356,7 +346,7 @@
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-4 lg:justify-end">
-                    <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', settings('whatsapp_number', '2348000000000')) }}?text={{ urlencode('Hello Victor, I am interested in arranging an inspection') }}" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-xl bg-terracotta hover:bg-terracotta-dark text-white font-bold text-center text-base shadow-xl shadow-espresso-dark/50 transition-all">
+                    <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', settings('whatsapp_number', '2348000000000')) }}?text={{ urlencode('Hello Gaps Homes Nig Ltd, I am interested in arranging an inspection') }}" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-xl bg-terracotta hover:bg-terracotta-dark text-white font-bold text-center text-base shadow-xl shadow-espresso-dark/50 transition-all">
                         Chat on WhatsApp
                     </a>
                     <a href="tel:{{ preg_replace('/[^\+0-9]/', '', settings('phone', '+234 800 000 0000')) }}" class="px-8 py-4 rounded-xl bg-ivory hover:bg-sand text-espresso-dark font-bold text-center text-base transition-all">

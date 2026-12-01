@@ -38,7 +38,7 @@ class StoreEnquiryRequest extends FormRequest
     {
         return [
             'name.required' => 'Please provide your full name.',
-            'phone.required' => 'Please provide your phone number so Victor can reach out to you.',
+            'phone.required' => 'Please provide your phone number so Gaps Homes Nig Ltd can reach out to you.',
             'message.required' => 'Please leave a brief message or question about this property.',
         ];
     }

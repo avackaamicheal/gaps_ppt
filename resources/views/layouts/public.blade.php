@@ -71,11 +71,11 @@
                             </svg>
                             <span>{{ settings('phone', '+234 800 000 0000') }}</span>
                         </a>
-                        <a href="mailto:{{ settings('email', 'info@victorakande.com') }}" class="hover:text-terracotta-dark transition-colors flex items-center gap-1.5">
+                        <a href="mailto:{{ settings('email', 'info@gapshomesnig.com') }}" class="hover:text-terracotta-dark transition-colors flex items-center gap-1.5">
                             <svg class="w-3.5 h-3.5 text-terracotta" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                             </svg>
-                            <span>{{ settings('email', 'info@victorakande.com') }}</span>
+                            <span>{{ settings('email', 'info@gapshomesnig.com') }}</span>
                         </a>
                     </div>
 
@@ -165,7 +165,7 @@
                             <svg class="w-4 h-4 text-terracotta shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                             </svg>
-                            <span>{{ settings('email', 'info@victorakande.com') }}</span>
+                            <span>{{ settings('email', 'info@gapshomesnig.com') }}</span>
                         </li>
                         <li class="flex items-start gap-2">
                             <svg class="w-4 h-4 text-terracotta shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

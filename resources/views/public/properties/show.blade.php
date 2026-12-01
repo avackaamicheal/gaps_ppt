@@ -298,7 +298,7 @@
                     <div class="space-y-3 pt-4 border-t border-sand/50">
                         @php
                             $waNumber = preg_replace('/[^0-9]/', '', settings('whatsapp_number', '2348000000000'));
-                            $waMessage = "Hello Victor, I am interested in property [{$property->reference}] - {$property->title}. Can we arrange an inspection?";
+                            $waMessage = "Hello Gaps Homes Nig Ltd, I am interested in property [{$property->reference}] - {$property->title}. Can we arrange an inspection?";
                             $waUrl = "https://wa.me/{$waNumber}?text=" . urlencode($waMessage);
                             $phoneUrl = 'tel:' . preg_replace('/[^\+0-9]/', '', settings('phone', '+234 800 000 0000'));
                         @endphp
@@ -323,10 +323,10 @@
                     <!-- Agent Assurance -->
                     <div class="pt-6 border-t border-sand/50 flex items-center gap-3.5">
                         <div class="w-11 h-11 rounded-full bg-espresso-dark text-sand font-black flex items-center justify-center shrink-0">
-                            {{ strtoupper(substr(settings('agent_name', 'Victor Akande'), 0, 1)) }}
+                            {{ strtoupper(substr(settings('agency_name', 'Gaps Homes Nig Ltd'), 0, 1)) }}
                         </div>
                         <div>
-                            <span class="block text-xs font-bold text-espresso-dark">{{ settings('agent_name', 'Victor Akande') }}</span>
+                            <span class="block text-xs font-bold text-espresso-dark">{{ settings('agency_name', 'Gaps Homes Nig Ltd') }}</span>
                             <span class="block text-2xs text-espresso/60">{{ settings('agent_title', 'Lead Independent Real Estate Advisor') }}</span>
                         </div>
                     </div>
@@ -337,7 +337,7 @@
                     <div class="flex items-center justify-between pb-3 border-b border-sand/50">
                         <div>
                             <h3 class="text-sm font-bold text-espresso-dark">Send Direct Website Enquiry</h3>
-                            <p class="text-2xs text-espresso/60 mt-0.5">Get a prompt personal response from Victor</p>
+                            <p class="text-2xs text-espresso/60 mt-0.5">Get a prompt personal response from Gaps Homes Nig Ltd</p>
                         </div>
                         <span class="w-2 h-2 rounded-full bg-terracotta animate-ping"></span>
                     </div>
@@ -415,10 +415,8 @@
 
                         <button type="submit"
                                 class="w-full py-3 px-4 rounded-xl bg-terracotta hover:bg-terracotta-dark text-white font-bold text-xs shadow-md shadow-terracotta/20 transition-all flex items-center justify-center gap-1.5 cursor-pointer">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-                            </svg>
-                            Submit Enquiry
+                            
+                            Submit Your Enquiry
                         </button>
                     </form>
                 </div>

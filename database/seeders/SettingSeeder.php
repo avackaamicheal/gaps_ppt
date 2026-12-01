@@ -21,7 +21,7 @@ class SettingSeeder extends Seeder
             ],
             [
                 'key' => 'agent_name',
-                'value' => 'Victor Akande',
+                'value' => 'Gaps Homes Nig Ltd',
                 'group' => 'general',
             ],
             [
@@ -43,7 +43,7 @@ class SettingSeeder extends Seeder
             ],
             [
                 'key' => 'email',
-                'value' => 'victor@example.com',
+                'value' => 'info@gapshomesnig.com',
                 'group' => 'contact',
             ],
             [
@@ -55,22 +55,22 @@ class SettingSeeder extends Seeder
             // Social Media
             [
                 'key' => 'social_instagram',
-                'value' => 'https://instagram.com/victorakande.realtor',
+                'value' => 'https://instagram.com/gapshomesnig',
                 'group' => 'social',
             ],
             [
                 'key' => 'social_linkedin',
-                'value' => 'https://linkedin.com/in/victorakande',
+                'value' => 'https://linkedin.com/company/gapshomesnig',
                 'group' => 'social',
             ],
             [
                 'key' => 'social_twitter',
-                'value' => 'https://x.com/victorakande',
+                'value' => 'https://x.com/gapshomesnig',
                 'group' => 'social',
             ],
             [
                 'key' => 'social_facebook',
-                'value' => 'https://facebook.com/victorakanderealestate',
+                'value' => 'https://facebook.com/gapshomesnig',
                 'group' => 'social',
             ],
 
